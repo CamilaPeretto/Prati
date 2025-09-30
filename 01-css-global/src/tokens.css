@@ -4,7 +4,7 @@
 /* TIPOGRAFIA */
 :root {
   --font-primary: 'Baskerville Display', serif;       /* Títulos / Logo */
-  --font-secondary: 'Helvetica Now Condensed', sans-serif;  /* Textos / corpo */
+  --font-secondary: 'Roboto Condensed', sans-serif;  /* Textos / corpo */
 
 /* CORES LIGHT MODE */
   --color-bg: #fff0f8;       /* Fundo */

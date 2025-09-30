@@ -7,8 +7,6 @@ export default function Navbar({ theme, toggleTheme, cartCount = 0}) {
         <div className="logo" aria-hidden>Mini Loja</div>
       </div>
 
-    
-
       <div className="navbar-right" aria-hidden={false}>
         <button
           className="btn btn-ghost"
