@@ -1,0 +1,38 @@
+/* IMPORT FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Baskerville+Display&family=Helvetica+Now+Condensed:wght@400;700&display=swap');
+
+/* TIPOGRAFIA */
+:root {
+  --font-primary: 'Baskerville Display', serif;       /* Títulos / Logo */
+  --font-secondary: 'Helvetica Now Condensed', sans-serif;  /* Textos / corpo */
+
+/* CORES LIGHT MODE */
+  --color-bg: #fff0f8;       /* Fundo */
+  --color-surface: #fff0f8;  /* Cards / superfícies */
+  --color-text: #1a1a1a;     /* Texto principal */
+  --color-muted: #665254;    /* Texto secundário / detalhes */
+  --color-accent: #522f2c;   /* Destaques / botões */
+  
+/* SOMBRA, BORDAS, ESPAÇAMENTOS */
+  --shadow: rgba(0,0,0,0.12) 0px 4px 12px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+
+/* TRANSIÇÃO */
+  --transition: 0.2s ease;
+  --container: 1280px;
+  --focus: 3px solid;
+}
+
+/* DARK MODE */
+[data-theme="dark"] {
+  --color-bg: #1a1a1a;
+  --color-surface: #272727;
+  --color-text: #fff0f8;
+  --color-muted: #b0a7a0;
+  --color-accent: #e8a0a4;
+}
